@@ -1,0 +1,5 @@
+{
+  "name": "SlimeGame.Editor",
+  "references": ["SlimeGame"],
+  "includePlatforms": ["Editor"]
+}
